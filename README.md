@@ -24,71 +24,71 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-<!DOCTYPE html>
-<html> 
-<head>
-    <title>Timetable</title>
-</head>            
-<title>Google <div class="Timetable"></div></title>
-    <body> 
-     <center> 
-     <img src="/logo.png" height="150" width="800">
-     </center>
-      <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3>
-        <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
-        <tr>
-          <th bgcolor="yellow">Day</th>    
-          <th bgcolor="yellow">8-10</th>
-          <th bgcolor="yellow">10-12</th>
-          <th bgcolor="yellow">12-1</th>
-          <th bgcolor="yellow">1-3</th>
-          <th bgcolor="yellow">3-5</th>
-        </tr>
-        <tr>
-           <th bgcolor="yellow">MONDAY </th>
-           <td>FREE SLOT  </td>
-           <td>WEB APP    </td>
-           <td rowspan="6">L<br>U<br>N<br>C<br>H </td>
-           <td>PYTHON     </td>
-           <td>FREE SLOT  </td>
-        </tr>
-        <tr>
-            <th bgcolor="yellow">TUESDAY  </th>
-            <td>FREE SLOT </td>
-            <td>STATISTICS</td>
-            <td>ENGLISH   </td>
-            <td>FREE SLOT </td>
-         </tr> 
-         <tr>
-            <th bgcolor="yellow">WEDNESDAY </th>
-            <td>FREE SLOT </td>
-            <td>FREE SLOT </td>
-            <td>MENTOR    </td>
-            <td>FREE SLOT </td>
-         </tr> 
-         <tr>
-            <th bgcolor="yellow">THURSDAY  </th>
-            <td>MACHINE   </td>
-            <td>STATISTICS</td>
-            <td>ENGLISH   </td>
-            <td>FREE SLOT </td>
-         </tr>
-          <tr>
-            <th bgcolor="yellow">FRIDAY    </th>
-            <td>MACHINE   </td>
-            <td>PYTHON    </td>
-            <td>C PROGRAM  </td>
-            <td>FREE SLOT </td>
-         </tr>
-         <tr>
-            <th bgcolor="yellow">SATURDAY  </th>
-            <td>STATISTICS</td>
-            <td>C PROGRAM  </td>
-            <td>FREE SLOT </td>
-            <td>WEB  APP  </td>
-         </tr>
-        </table>
-        <br> 
+    <!DOCTYPE html>
+    <html> 
+        <head>
+            <title>Timetable</title>
+        </head>            
+            <title>Google <div class="Timetable"></div></title>
+        <body> 
+             <center> 
+             <img src="/logo.png" height="150" width="800">
+             </center>
+         <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3>
+         <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
+            <tr>
+              <th bgcolor="yellow">Day</th>    
+              <th bgcolor="yellow">8-10</th>
+              <th bgcolor="yellow">10-12</th>
+              <th bgcolor="yellow">12-1</th>
+              <th bgcolor="yellow">1-3</th>
+              <th bgcolor="yellow">3-5</th>
+            </tr>
+            <tr>
+               <th bgcolor="yellow">MONDAY </th>
+               <td>FREE SLOT  </td>
+               <td>WEB APP    </td>
+               <td rowspan="6">L<br>U<br>N<br>C<br>H </td>
+               <td>PYTHON     </td>
+               <td>FREE SLOT  </td>
+            </tr>
+            <tr>
+                <th bgcolor="yellow">TUESDAY  </th>
+                <td>FREE SLOT </td>
+                <td>STATISTICS</td>
+                <td>ENGLISH   </td>
+                <td>FREE SLOT </td>
+             </tr> 
+             <tr>
+                <th bgcolor="yellow">WEDNESDAY </th>
+                <td>FREE SLOT </td>
+                <td>FREE SLOT </td>
+                <td>MENTOR    </td>
+                <td>FREE SLOT </td>
+             </tr> 
+             <tr>
+                <th bgcolor="yellow">THURSDAY  </th>
+                <td>MACHINE   </td>
+                <td>STATISTICS</td>
+                <td>ENGLISH   </td>
+                <td>FREE SLOT </td>
+             </tr>
+              <tr>
+                <th bgcolor="yellow">FRIDAY    </th>
+                <td>MACHINE   </td>
+                <td>PYTHON    </td>
+                <td>C PROGRAM  </td>
+                <td>FREE SLOT </td>
+             </tr>
+             <tr>
+                <th bgcolor="yellow">SATURDAY  </th>
+                <td>STATISTICS</td>
+                <td>C PROGRAM  </td>
+                <td>FREE SLOT </td>
+                <td>WEB  APP  </td>
+             </tr>
+            </table>
+            <br> 
         <table border="5" cellpadding="7" cellspacing="2" align="center">
          <tr>
            <th><h4>S.NO</h4></th>    
